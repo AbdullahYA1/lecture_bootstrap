@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    background-color: beige;
+    margin:40px
+}
+
+.nav-container {
+    align-items: center;
+    text-align: center;
+}
+
+.nav-links{
+ list-style: none;
+ display: flex;
+ justify-content: center;
+ gap: 20px;
+}
+.nav-links a {
+text-decoration: none;
+color: black;
+padding: 10px;
+}
+
+.nav-links a:hover {
+    color: azure;
+    background-color: brown;
+    border-radius: 10px;
+}

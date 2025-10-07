@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #f8f9fa;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-align: center;
+  margin: 40px;
+}
+.profile-card {
+  background-color: #ffffff;
+  border: solid 1px #e9ecef;
+  width: 50%;
+  padding: 20px;
+  border-radius: 10px;
+  margin: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.profile-image {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-image img {
+  width: 50%;
+  border-radius: 10px;
+}
+.profile-info {
+  padding: 10px;
+}
+.profile-info h3 {
+  padding: 10px;
+  color: #2c3e50;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+.profile-brif {
+  font-family: serif;
+  padding: 10px;
+  font-size: 1.5rem;
+  color: #6c757d;
+}
+.profile-skill {
+  gap: 10px;
+  justify-content: center;
+  text-align: center;
+}
+.profile-skill ul {
+  list-style: none;
+  padding: 10px;
+
+}
+.skill-container {
+  padding: 3px;
+  font-size: 1.4rem;
+  font-style: italic;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: #1a3049;
+  color: white;
+  border-radius: 10px;
+}
+.profile-links{
+    padding: 10px;
+}
+.profile-links a{
+    text-decoration: none;
+    color: #2c3e50;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.1rem;
+    font-style: oblique;
+}
+.profile-links a:hover {
+color: white;
+background: #2c3e50;
+border-radius: 10px;
+border: solid 1px #007bff;
+}
+
+
+
+
+
+/* position*/
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4fbff;
+  padding: 30px;
+}
+
+h2 {
+  color: #063e5f;
+  margin-bottom: 20px;
+}
+
+.container {
+  position: relative; /* مهم حتى يحدد المرجع لـ absolute */
+  background-color: #d7ecfa;
+  border: 2px dashed #75bae6;
+  height: 200px;
+  width: 300px;
+  margin: auto;
+  padding-top: 30px;
+}
+
+.box {
+  width: 100px;
+  height: 50px;
+  line-height: 50px;
+  margin: 10px auto;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.static-box {
+  background-color: #2a9fd6;
+  position: static;
+}
+
+.relative-box {
+  background-color: #1e80b6;
+  position: relative;
+  top: 10px;   /* تحركت شوي تحت */
+  left: 30px;  /* وتحركت شوي يمين */
+}
+
+.absolute-box {
+  background-color: #063e5f;
+  position: absolute;
+  top: 40px;   /* تطفو فوق */
+  right: 40px; /* في زاوية الحاوية */
+}
+
+/* product card*/
+
+
